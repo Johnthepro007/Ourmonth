@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Froilan &amp; Donna, with all my love</title>
+<meta name="claude:search" content="A modern romantic gift website for couples celebrating a monthsary or anniversary. A dusty-rose hero with the couple's names, an envelope that opens a love letter with soft piano music, a big time-together counter, alternating photo story rows, a first-design paper love letter and a send-a-hug button. Elegant blush wedding-website style.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ourweb.css">
+</head>
+<body>
+<div id="bar"></div>
+<button id="music" class="glass" aria-label="Music on or off"><span class="eq"><i></i><i></i><i></i></span><span id="mlabel">Music on</span></button>
+<div id="hearts" aria-hidden="true"></div>
+
+<section id="landing">
+  <div class="hero">
+    <p class="dateline" id="hDate"></p>
+    <p class="kick script">A love letter for you</p>
+    <h1 class="names" id="hNames"></h1>
+    <p class="tag" id="hTag"></p>
+    <div class="env" id="env"><div class="flap"></div><div class="heart">♥</div></div>
+    <button class="btn light" id="openBtn">Open your letter</button>
+    <p class="note">December 16 2026. Happy 1st monthsary, my love!!!</p>
+    <p class="note">I will always love you everyday!!!</p>
+  </div>
+</section>
+
+<main id="story">
+  <section id="s-letter"><div class="wrap">
+    <article class="letter" id="letter"></article>
+    <div class="lact"><button class="ghost" id="skip">Show all</button><button class="btn" id="cont">Continue</button></div>
+  </div></section>
+
+  <section id="s-story"><div class="wrap">
+    <h2 class="mix"><em>Our Story</em><b>The allignment about how</b><em> We fell in love</em></h2>
+    <p class="intro" id="intro"></p>
+    <div class="count" id="count" role="timer" aria-live="off"></div>
+    <h2>Our story</h2>
+    <p class="lead" id="since"></p>
+    <div class="rows" id="rows"></div>
+  </div></section>
+
+  <section id="s-end"><div class="wrap">
+    <h2>Why I choose you</h2>
+    <ul class="reasons" id="reasons"></ul>
+    <div class="end">
+      <p class="script" id="endName"></p>
+      <p id="endLine"></p>
+      <button class="btn light" id="hug">Tap ni para my heart-heart ko HAHAHA ♥</button>
+      <p style="margin-top:22px"><button class="ghost" id="again">Read the letter again</button></p>
+    </div>
+  </div></section>
+</main>
+
+<nav id="dock" class="glass" aria-label="Sections">
+  <button data-t="s-letter" class="on">Letter</button><button data-t="s-story">Story</button><button data-t="s-end">Love</button>
+</nav>
+
+<script src="ourweb.js" defer></script>
+</body>
+</html>
